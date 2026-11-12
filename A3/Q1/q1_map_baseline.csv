@@ -1,0 +1,2 @@
+﻿n_test,test_errors,test_accuracy,test_error_probability,error_percent,ci95_lower,ci95_upper
+100000,14648,0.85352,0.14648,14.648,0.14429,0.14867
